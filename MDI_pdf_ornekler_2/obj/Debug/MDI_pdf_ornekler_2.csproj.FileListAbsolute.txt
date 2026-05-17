@@ -1,0 +1,10 @@
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\bin\Debug\MDI_pdf_ornekler_2.exe.config
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\bin\Debug\MDI_pdf_ornekler_2.exe
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\bin\Debug\MDI_pdf_ornekler_2.pdb
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.csproj.AssemblyReference.cache
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.Form1.resources
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.Properties.Resources.resources
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.csproj.GenerateResource.cache
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.exe
+C:\Users\ASUS\source\repos\MDI_pdf_ornekler_2\MDI_pdf_ornekler_2\obj\Debug\MDI_pdf_ornekler_2.pdb
